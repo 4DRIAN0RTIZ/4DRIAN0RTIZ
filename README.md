@@ -16,6 +16,15 @@ Software Engineering & Management at Universidad Tecnológica de Jalisco. Curren
 
 Interested in open source, AI and automation (MCP), self-hosted infrastructure, DevOps and cybersecurity. Neovim on Arch/Manjaro (btw).
 
+## Currently working on
+
+<!-- CURRENT-WORK:START -->
+- [tinktui](https://github.com/4DRIAN0RTIZ/tinktui): Safe execution
+- [NeoComposer](https://github.com/4DRIAN0RTIZ/NeoComposer): Gestión avanzada de correo
+- [flintbox](https://github.com/4DRIAN0RTIZ/flintbox): Navegación keyboard-driven por secciones estilo Posting
+- [roadie](https://github.com/4DRIAN0RTIZ/roadie): Agregar en la pantalla principal la version del ultimo release de cada proyecto
+<!-- CURRENT-WORK:END -->
+
 ## Projects
 
 - [NeoComposer](https://github.com/4DRIAN0RTIZ/NeoComposer): send emails from the terminal using Neovim.

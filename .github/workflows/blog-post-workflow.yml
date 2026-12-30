@@ -16,3 +16,12 @@ jobs:
         with:
           feed_list: "https://cuevaneander.tech/blog/rss.xml"
           max_post_count: 5
+      - name: Update current work
+        run: ./.github/scripts/current-work.sh
+      - name: Commit current work
+        run: |
+          git diff --quiet README.md && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "docs(readme): update current work" README.md
+          git push

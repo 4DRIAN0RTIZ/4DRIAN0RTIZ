@@ -6,7 +6,7 @@
 
 Full Stack Developer · Guadalajara, Mexico
 
-[Portfolio](https://developer.cuevaneander.tech) · [Blog](https://cuevaneander.tech/blog) · [LinkedIn](https://www.linkedin.com/in/4drian0rtiz/) · [Email](mailto:adrian.ortiz.bustos@hotmail.com)
+[Portfolio](https://developer.cuevaneander.tech) · [Blog](https://cuevaneander.tech/blog) · [LinkedIn](https://www.linkedin.com/in/4drian0rtiz/) · [Mastodon](https://mastodon.social/@4drian0rtiz) · [Email](mailto:adrian.ortiz.bustos@hotmail.com)
 
 </div>
 

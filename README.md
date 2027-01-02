@@ -35,11 +35,11 @@ Interested in open source, AI and automation (MCP), self-hosted infrastructure, 
 ## Latest posts
 
 <!-- BLOG-POST-LIST:START -->
+- [Habitica: la misión imposible de lavar la cafetera](https://cuevaneander.tech/blog/habitica-la-mision-imposible-de-lavar-la-cafetera/)
 - [Me caso: y hasta mi boda la deployé](https://cuevaneander.tech/blog/me-caso-y-hasta-mi-boda-la-deploye/)
 - [Fingerprinting: tu stack habla aunque Cloudflare le tape la boca](https://cuevaneander.tech/blog/fingerprinting-tu-stack-habla-aunque-cloudflare-le-tape-la-boca/)
 - [Navi: dejé de googlear comandos que ya había googleado](https://cuevaneander.tech/blog/navi-deje-de-googlear-comandos-que-ya-habia-googleado/)
 - [Terminal Browser: le puse ojos a mi agente](https://cuevaneander.tech/blog/terminal-browser-le-puse-ojos-a-mi-agente/)
-- [JEV: un modelo que no chatea, decide](https://cuevaneander.tech/blog/jev-un-modelo-que-no-chatea-decide/)
 <!-- BLOG-POST-LIST:END -->
 
 ## Stack
